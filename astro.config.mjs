@@ -4,7 +4,6 @@ import starlight from '@astrojs/starlight';
 import catppuccin from "@catppuccin/starlight";
 import sitemap from '@astrojs/sitemap';
 import starlightFullViewMode from 'starlight-fullview-mode';
-import starlightBlog from 'starlight-blog';
 import { pluginLineNumbers } from '@expressive-code/plugin-line-numbers'
 
 // https://astro.build/config

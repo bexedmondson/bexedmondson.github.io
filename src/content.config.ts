@@ -2,7 +2,6 @@ import { defineCollection, z } from 'astro:content';
 import { docsLoader } from '@astrojs/starlight/loaders';
 import { docsSchema } from '@astrojs/starlight/schema';
 import { glob } from 'astro/loaders';
-import { blogSchema } from 'starlight-blog/schema';
 
 export const collections = {
     games: defineCollection({
