@@ -2,7 +2,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import catppuccin from "@catppuccin/starlight";
-import sitemap from '@astrojs/sitemap';
 import starlightFullViewMode from 'starlight-fullview-mode';
 import { pluginLineNumbers } from '@expressive-code/plugin-line-numbers'
 
@@ -34,24 +33,28 @@ export default defineConfig({
                 href: 'https://www.twitch.tv/thebexgames' 
             }
         ],
-        sidebar: [
-            {
-                label: 'games',
-                items: [{ autogenerate: { "directory": "games" } }]
-            },
-            {
-                label: 'other projects',
-                items: [{ autogenerate: { "directory": "projects" } }]
-            },
-            {
-                label: 'about',
-                slug: 'about'
-            },
-            {
-                label: 'contact',
-                slug: 'contact'
-            }
-        ],
+        // sidebar: [
+        //     {
+        //         label: 'games',
+        //         items: [{ autogenerate: { "directory": "games" } }]
+        //     },
+        //     {
+        //         label: 'other projects',
+        //         items: [{ autogenerate: { "directory": "projects" } }]
+        //     },
+        //     {
+        //         label: 'blog',
+        //         items: [{ autogenerate: { "directory": "blog" } }]
+        //     },
+        //     {
+        //        label: 'about',
+        //        slug: 'about'
+        //     },
+        //     {
+        //        label: 'contact',
+        //        slug: 'contact'
+        //     }
+        // ],
         plugins: [
             catppuccin({
                 dark: { flavor: "mocha", accent: "sapphire" },
@@ -76,6 +79,5 @@ export default defineConfig({
             plugins: [pluginLineNumbers()],
             styleOverrides: { borderRadius: '0.3rem' },
         }     
-		}), 
-        sitemap()],
+		})],
 });

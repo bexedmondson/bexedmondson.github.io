@@ -10,7 +10,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.4.1",
     "@astrojs/starlight": "^0.41.7",
     "@catppuccin/starlight": "^2.1.0",
     "@expressive-code/plugin-line-numbers": "^0.44.1",
